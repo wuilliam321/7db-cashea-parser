@@ -1,0 +1,48 @@
+Instrucciones para parsear operaciones de Cashea:
+
+Hemos consolidado dos scripts distintos para no dejar lugar a dudas, según el origen de los datos. Ambos scripts generan como salida archivos distintos (`output_cuotas.txt` y `output_factoring.txt`) conservando exactamente la misma estructura de 14 columnas. Las columnas que no pueden ser rellenadas con la información de los JSON se dejan intencionalmente vacías (en blanco).
+
+---
+1. Procesamiento de Cuotas (parse_cuotas.py)
+   - Archivo de entrada esperado: `cuotas.json` (dentro del dict `queryData`).
+   - Archivo de salida: `output_cuotas.txt`
+   - Mapeo utilizado:
+     - `# Referencia`: (Vacío)
+     - `Fecha de Transacción`: `fecha_cuota`
+     - `Nro Cuota Pagada`: `nro_cuota`
+     - `Moneda`: 'VES' por defecto
+     - `Método de Pago`: (Vacío)
+     - `Cuenta`: `bankholder`
+     - `Monto Pagado en USD`: `monto_cuota` (se cambian puntos por comas)
+     - `Monto Pagado en VES`: (Vacío)
+     - `Fecha de Tasa de Cambio`: (Vacío)
+     - `Tasa de Cambio`: (Vacío)
+     - `# Orden`: `nro_orden`
+     - `# Factura`: (Vacío)
+     - `Sucursal`: `sucursal`
+     - `Monto Asignado`: `monto_cuota` (se cambian puntos por comas)
+   - Uso: `python3 parse_cuotas.py`
+
+---
+2. Procesamiento de Factoring (parse_factoring.py)
+   - Archivo de entrada esperado: `factoring.json` (dentro del dict `queryData`).
+   - Archivo de salida: `output_factoring.txt`
+   - Mapeo utilizado:
+     - `# Referencia`: (Vacío)
+     - `Fecha de Transacción`: `Fecha Recompra`
+     - `Nro Cuota Pagada`: `Nro de cuota`
+     - `Moneda`: 'VES' por defecto
+     - `Método de Pago`: (Vacío)
+     - `Cuenta`: (Vacío)
+     - `Monto Pagado en USD`: `Costo por cuota` (se cambian puntos por comas)
+     - `Monto Pagado en VES`: (Vacío)
+     - `Fecha de Tasa de Cambio`: (Vacío)
+     - `Tasa de Cambio`: (Vacío)
+     - `# Orden`: `Orden`
+     - `# Factura`: `Factura`
+     - `Sucursal`: (Vacío)
+     - `Monto Asignado`: `Costo por cuota` (se cambian puntos por comas)
+   - Uso: `python3 parse_factoring.py`
+
+---
+Nota: La estructura de los archivos resultantes será siempre un archivo TSV (separado por tabulaciones), listo para ser copiado/importado en hojas de cálculo o sistemas administrativos.

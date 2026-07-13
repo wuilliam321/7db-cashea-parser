@@ -1,0 +1,4 @@
+# Referencia	Fecha de Transacción	Nro Cuota Pagada	Moneda	Método de Pago	Cuenta	Monto Pagado en USD	Monto Pagado en VES	Fecha de Tasa de Cambio	Tasa de Cambio	# Orden	# Factura	Sucursal	Monto Asignado	DONE	BINANCE										
+18280585328972	4/2/2026	1	VES	Transferencia	GILZA CAROLINA BALETA ZULETA	6,67	2500,55	04/02/2026	375,08	73984980	128	Séptimo Día Boutique CC Rodeo Plaza	6,67	SI	532,40	4,696750563									
+123514003521	5/2/2026	1	VES	Pago Móvil	GILZA CAROLINA BALETA ZULETA	23,00	8704,54	05/02/2026	378,46	75280587	131	Séptimo Día Boutique CC Rodeo Plaza	23,00	SI	541,24	16,08258813									
+268241	8/2/2026	1	VES	Pago Móvil	GILZA CAROLINA BALETA ZULETA	10,00	3812,00	08/02/2026	381,11	73119823	126	Séptimo Día Boutique CC Rodeo Plaza	10,00	SI	540,80	7,048816568									
